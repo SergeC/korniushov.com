@@ -4,7 +4,7 @@ import Link from 'next/link'
 import {usePathname} from 'next/navigation'
 import {cn} from '@/lib/utils'
 import {ModeToggle} from '@/components/mode-toggle'
-import {FileText, User, PawPrint} from 'lucide-react'
+import {FileText, User, PawPrint, BookOpen} from 'lucide-react'
 import {authorName} from "@/lib/consts";
 import {UkrainianFlag} from "@/components/icons";
 import {MobileNav} from "@/components/mobile-nav";
@@ -49,6 +49,18 @@ export function Navigation() {
               <div className="flex items-center space-x-2">
                 <User className="h-4 w-4" />
                 <span>About</span>
+              </div>
+            </Link>
+            <Link
+              href="/books"
+              className={cn(
+                "transition-colors hover:text-foreground/80",
+                pathname === '/books' ? "text-foreground" : "text-foreground/60"
+              )}
+            >
+              <div className="flex items-center space-x-2">
+                <BookOpen className="h-4 w-4" />
+                <span>Books</span>
               </div>
             </Link>
           </nav>

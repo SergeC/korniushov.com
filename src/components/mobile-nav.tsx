@@ -7,7 +7,7 @@ import {cn} from "@/lib/utils"
 import {Button} from "@/components/ui/button"
 import {ScrollArea} from "@/components/ui/scroll-area"
 import {Sheet, SheetContent, SheetTitle, SheetTrigger} from "@/components/ui/sheet"
-import {Home, FileText, User} from 'lucide-react'
+import {Home, FileText, User, BookOpen} from 'lucide-react'
 import {authorName} from "@/lib/consts"
 import {UkrainianFlag} from "@/components/icons"
 
@@ -87,6 +87,14 @@ export function MobileNav() {
                         >
                             <User className="h-4 w-4" />
                             <span>About</span>
+                        </MobileLink>
+                        <MobileLink
+                            href="/books"
+                            className="flex items-center space-x-2"
+                            onOpenChange={setOpen}
+                        >
+                            <BookOpen className="h-4 w-4" />
+                            <span>Books</span>
                         </MobileLink>
                     </div>
                 </ScrollArea>

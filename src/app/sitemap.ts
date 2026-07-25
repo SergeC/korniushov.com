@@ -18,6 +18,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }, {
       url: '/about',
       priority: 0.8,
+    }, {
+      url: '/books',
+      priority: 0.8,
     },
   ];
 
