@@ -1,5 +1,5 @@
 import {Button} from "@/components/ui/button";
-import {Linkedin, MapPin} from "lucide-react";
+import {MapPin} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -12,6 +12,7 @@ import {
   twitterURL
 } from "@/lib/consts";
 import {SiGithub, SiX} from "@icons-pack/react-simple-icons";
+import {LinkedinIcon} from "@/components/icons/linkedin-icon";
 
 export function AuthorHero() {
   return (<>
@@ -36,7 +37,7 @@ export function AuthorHero() {
         <div className="flex space-x-3 pt-6 justify-center md:justify-start">
           <Button variant="outline" size="icon" asChild>
             <Link href={linkedinURL} target="_blank" rel="nofollow">
-              <Linkedin className="h-5 w-5"/>
+              <LinkedinIcon className="h-5 w-5"/>
             </Link>
           </Button>
           <Button variant="outline" size="icon" asChild>

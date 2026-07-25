@@ -1,11 +1,11 @@
 import {Card, CardContent, CardHeader, CardTitle} from "@/components/ui/card"
-import {Linkedin} from "lucide-react"
 import {AuthorHero} from "@/components/author-hero";
 import {AuthorBio} from "@/components/author-bio";
 import {AuthorSkills} from "@/components/author-skills";
 import Link from "next/link";
 import {githubURL, linkedinURL, twitterURL} from "@/lib/consts";
 import {SiGithub, SiX} from "@icons-pack/react-simple-icons";
+import {LinkedinIcon} from "@/components/icons/linkedin-icon";
 import {AboutPageSchema} from "@/lib/jsonLd";
 
 export default function AboutPage() {
@@ -27,7 +27,7 @@ export default function AboutPage() {
                     href={linkedinURL}
                     target="_blank" rel="nofollow"
                     className="flex items-center space-x-2 text-muted-foreground hover:text-foreground transition-colors">
-                  <Linkedin className="h-4 w-4"/>
+                  <LinkedinIcon className="h-4 w-4"/>
                   <span>LinkedIn</span>
                 </Link>
                 <Link
