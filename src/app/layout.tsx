@@ -15,6 +15,10 @@ import {PersonSchema} from "@/lib/jsonLd";
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_FRONTEND_HOST ?? 'https://korniushov.com'),
+  alternates: {
+    canonical: '/',
+  },
   title: {
     template: '%s | ' + authorName,
     default: authorName, // a default is required when creating a template
