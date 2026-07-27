@@ -1,0 +1,29 @@
+# Serhii Korniushov
+
+> Lead Software Engineer with 10+ years of experience building scalable systems, primarily in FinTech. Based in Austin, TX (originally from Dnipro, Ukraine).
+
+Personal site: bio, blog, book recommendations, and contact links.
+
+## Profile
+
+- Role: Lead Software Engineer
+- Domains: FinTech, Stock Trading, Financial Markets, GameDev
+- Backend: PHP, Symfony, PostgreSQL, CI/CD, High-load, Zero Downtime
+- Frontend: Next.js, TypeScript, Tailwind CSS, Bootstrap CSS
+- Tools: Kubernetes, Docker, AWS, Terraform
+
+## Pages
+
+- [About](https://korniushov.com/about): Full bio and background.
+- [Blog](https://korniushov.com/blog): Technical writing, mainly PHP/Symfony/backend engineering.
+- [Books](https://korniushov.com/books): Favorite book recommendations.
+
+## Blog Posts
+
+- [Accessing private properties in PHP](https://korniushov.com/blog/accessing-private-properties-in-php): Covers reading private properties via reflection in both the defining class and parent-class scenarios. (2025-02-20)
+
+## Contact
+
+- [GitHub](https://github.com/SergeC)
+- [LinkedIn](https://www.linkedin.com/in/serhii-korniushov/)
+- [X](https://x.com/scornushov)
