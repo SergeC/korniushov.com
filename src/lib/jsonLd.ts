@@ -22,13 +22,15 @@ import {
     siteDescription,
     twitterURL,
 } from "@/lib/consts";
-import {AboutPage, Blog, BlogPosting, Person, ProfilePage, WithContext} from "schema-dts";
+import {AboutPage, Blog, BlogPosting, ItemList, Person, ProfilePage, WithContext} from "schema-dts";
 import {getAllPosts, Module, Post} from "@/lib/blog";
+import {books} from "@/lib/books";
 
 const personId = `${process.env.NEXT_PUBLIC_FRONTEND_HOST}/#person`;
 const profilePageId = `${process.env.NEXT_PUBLIC_FRONTEND_HOST}/#profilepage`;
 const aboutPageId = `${process.env.NEXT_PUBLIC_FRONTEND_HOST}/about`;
 const blogId = `${process.env.NEXT_PUBLIC_FRONTEND_HOST}/blog`;
+const booksId = `${process.env.NEXT_PUBLIC_FRONTEND_HOST}/books`;
 
 export const PersonSchema: WithContext<Person> = {
     '@context': 'https://schema.org',
@@ -175,6 +177,27 @@ export const BlogSchema: WithContext<Blog> = {
         datePublished: post.createdAt.toISOString(),
         url: `${process.env.NEXT_PUBLIC_FRONTEND_HOST}/blog/${post.slug}`,
         author: {'@id': personId},
+    })),
+}
+
+export const BooksSchema: WithContext<ItemList> = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    '@id': booksId,
+    url: `${process.env.NEXT_PUBLIC_FRONTEND_HOST}/books`,
+    name: `${authorName}'s Favorite Books`,
+    itemListElement: books.map((book, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+            '@type': 'Book',
+            name: book.title,
+            author: {
+                '@type': 'Person',
+                name: book.author,
+            },
+            url: `https://www.amazon.com/dp/${book.asin}`,
+        },
     })),
 }
 

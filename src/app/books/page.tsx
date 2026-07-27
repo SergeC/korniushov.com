@@ -1,6 +1,7 @@
 import {Card, CardTitle, CardDescription} from "@/components/ui/card"
 import {BookEmbed} from "@/components/book-embed";
 import {books} from "@/lib/books";
+import {BooksSchema} from "@/lib/jsonLd";
 
 export default function BooksPage() {
   return (
@@ -21,6 +22,7 @@ export default function BooksPage() {
               </Card>
           ))}
         </div>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(BooksSchema)}}/>
       </div>
   )
 }
