@@ -6,6 +6,7 @@ import {Navigation} from "@/components/navigation";
 import {Footer} from "@/components/footer";
 import {
   authorName,
+  authorOccupation,
   siteDescription,
   siteKeywords,
   twitterUsername
@@ -25,7 +26,14 @@ export const metadata: Metadata = {
   twitter: {
     title: authorName,
     description: siteDescription,
-    creator: twitterUsername,
+    creator: '@' + twitterUsername,
+    card: 'summary_large_image',
+    images: [{
+      url: '/og-image.png',
+      width: 1200,
+      height: 630,
+      alt: `${authorName} — ${authorOccupation}`,
+    }],
   },
   openGraph: {
     title: authorName,
@@ -34,6 +42,12 @@ export const metadata: Metadata = {
     siteName: authorName,
     locale: 'en_US',
     type: 'website',
+    images: [{
+      url: '/og-image.png',
+      width: 1200,
+      height: 630,
+      alt: `${authorName} — ${authorOccupation}`,
+    }],
   },
   alternates: {
     canonical: './',

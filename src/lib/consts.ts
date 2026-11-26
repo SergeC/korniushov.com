@@ -3,9 +3,9 @@ export const authorPhoto = 'https://pbs.twimg.com/profile_images/686928492496306
 export const authorOccupation = 'Lead Software Engineer';
 export const authorLocation = 'Austin, TX';
 export const siteKeywords = [authorName, 'software development', 'software engineering', 'symfony', 'php', 'fintech', 'artificial intelligence', 'startups'];
-export const siteDescription = `${authorName}, a ${authorOccupation} with 10+ years of experience building scalable systems, primarily in FinTech`;
+export const siteDescription = `${authorName}, a ${authorOccupation} with 12+ years of experience building scalable systems, primarily in FinTech`;
 
-export const twitterUsername = 'scornushov';
+export const twitterUsername = 'skorniushov';
 export const twitterURL = `https://x.com/${twitterUsername}`;
 export const githubURL = 'https://github.com/SergeC';
 export const linkedinURL = 'https://www.linkedin.com/in/serhii-korniushov/';
